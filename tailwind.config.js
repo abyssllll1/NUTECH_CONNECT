@@ -6,15 +6,6 @@ export default {
       fontFamily: { sans: ['"Figtree Variable"', 'Figtree', 'system-ui', 'sans-serif'] },
       // Values live in src/index.css, one set for light and one for dark.
       colors: {
-        glass: {
-          bg: "rgba(19, 17, 24, 0.8)",
-          card: "rgba(30, 27, 38, 0.45)",
-          border: "rgba(255, 255, 255, 0.08)",
-          primary: "#A084E8",
-          secondary: "#8BE8CB",
-          textDark: "#E2E0E6",
-          textSub: "#918E99",
-        },
         canvas: 'var(--canvas)',
         card: 'var(--card)',
         sunken: 'var(--sunken)',
